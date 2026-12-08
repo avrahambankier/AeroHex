@@ -1,0 +1,67 @@
+@font-face {
+  font-family: "Xirod";
+  src: url("fonts/xirod.otf") format("opentype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+/* The game uses Xirod for its distinctive angular wordmark and display UI. */
+.wordmark {
+  font-family: "Xirod", "Arial", sans-serif;
+  font-size: 1.18rem;
+  font-weight: 400;
+  letter-spacing: 0.055em;
+}
+
+.wordmark span {
+  color: inherit;
+  text-shadow: 0 0 16px #50eaff88;
+}
+
+.wordmark b {
+  font-family: var(--mono);
+  font-size: 0.62rem;
+}
+
+/* Raise the HUD-style microcopy to comfortable, readable sizes. */
+nav a,
+.site-footer a,
+.nav-tag,
+.eyebrow,
+.button,
+.availability,
+.shot-caption,
+.vertical-stamp,
+.hero-index,
+.ticker-track,
+.section-top p:last-child,
+.run-stats small,
+.game-frame figcaption,
+.screen-card figcaption,
+.frame-corner,
+.feature-grid .eyebrow,
+.site-footer p,
+.policy-meta {
+  font-size: max(0.7rem, 0.82em);
+}
+
+.feature-grid article p:last-child {
+  font-size: 0.92rem;
+}
+
+@media (max-width: 620px) {
+  .wordmark {
+    font-size: 0.98rem;
+  }
+
+  .site-header nav a {
+    font-size: 0.7rem;
+  }
+
+  .section-top p:last-child,
+  .screen-card figcaption,
+  .run-stats small {
+    font-size: 0.66rem;
+  }
+}
