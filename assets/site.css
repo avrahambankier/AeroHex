@@ -16,6 +16,7 @@
 .tester-button{margin-top:8px}
 .tester-note{font-size:.86rem;line-height:1.6;color:#91a4ba!important}
 .tester-note strong{color:#d9f7ff}
+.tester-note a{color:var(--cyan);text-underline-offset:3px}
 .tester-mark{position:relative;z-index:1;display:grid;place-items:center;width:176px;height:176px;border:1px solid #ff39d475;border-radius:50%;background:radial-gradient(circle,#ff39d41a,#081026 68%);box-shadow:0 0 42px #ff39d426,inset 0 0 28px #50eaff1b}
 .tester-mark span{color:#e9faff;font:900 3.2rem var(--sans);letter-spacing:-.08em;text-shadow:0 0 20px #50eaff9c}
 .tester-mark small{position:absolute;bottom:25px;color:#ff9ced;text-align:center;font: .51rem/1.4 var(--mono);letter-spacing:.15em}
